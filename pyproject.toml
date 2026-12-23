@@ -1,0 +1,6 @@
+[project]
+name="puppy-voice"
+version="1.2.0"
+description="小狗配音：配音队列、参考音频角色库、外部克隆引擎对接、情感预设、SRT 与音频管理"
+requires-python=">=3.9"
+dependencies=[]
